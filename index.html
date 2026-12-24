@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поддержка веб-проектов — учебный макет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <video class="hero__video" autoplay muted loop playsinline poster="img/laptop.png">
+      <source src="video.mp4" type="video/mp4">
+    </video>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__inner">
+      <div class="topbar">
+        <a class="brand" href="#top">
+          <img src="img/drupal-coder.svg" alt="Логотип студии" width="160" height="32">
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item nav__item--active"><a href="#services">Поддержка</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <button class="nav__link" type="button" aria-expanded="false">Администрирование</button>
+              <ul class="dropdown">
+                <li><a href="#services">Миграция</a></li>
+                <li><a href="#services">Бэкапы</a></li>
+                <li><a href="#services">Аудит безопасности</a></li>
+                <li><a href="#services">Оптимизация скорости</a></li>
+                <li><a href="#services">Переезд на HTTPS</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a href="#cases">Кейсы</a></li>
+            <li class="nav__item"><a href="#tariffs">Тарифы</a></li>
+            <li class="nav__item"><a href="#faq">FAQ</a></li>
+            <li class="nav__item"><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <button class="burger" type="button" id="burgerBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__text">
+          <h1>Поддержка и развитие веб-проектов</h1>
+          <p>Сопровождение сайтов любой сложности: стабильность, обновления, скорость и предсказуемый SLA.</p>
+          <a class="btn btn--outline" href="#tariffs">Тарифы</a>
+        </div>
+
+        <div class="metrics">
+          <div class="metric metric--lead">
+            <div class="metric__value">#1 <img src="img/cup.png" alt="" width="24" height="24"></div>
+            <div class="metric__desc">Учебный рейтинг по версии примера</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">3+</div>
+            <div class="metric__desc">Средний опыт специалистов</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">14</div>
+            <div class="metric__desc">Лет практики в сфере</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">50+</div>
+            <div class="metric__desc">Готовых модулей и решений</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">90 000+</div>
+            <div class="metric__desc">Часов поддержки</div>
+          </div>
+          <div class="metric">
+            <div class="metric__value">300+</div>
+            <div class="metric__desc">Проектов на сопровождении</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильное меню" hidden>
+    <ul class="mobile-menu__list">
+      <li><a href="#services">Поддержка</a></li>
+      <li>
+        <button class="mobile-menu__toggle" type="button" aria-expanded="false">Администрирование</button>
+        <ul class="mobile-menu__sub">
+          <li><a href="#services">Миграция</a></li>
+          <li><a href="#services">Бэкапы</a></li>
+          <li><a href="#services">Аудит безопасности</a></li>
+          <li><a href="#services">Оптимизация скорости</a></li>
+          <li><a href="#services">Переезд на HTTPS</a></li>
+        </ul>
+      </li>
+      <li><a href="#cases">Кейсы</a></li>
+      <li><a href="#tariffs">Тарифы</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section__title">Компетенции команды</h2>
+        <div class="competencies">
+          <article class="comp-card"><img src="img/competency-1.svg" alt="" width="64" height="64"><p>Обновление контента и разделов</p></article>
+          <article class="comp-card"><img src="img/competency-2.svg" alt="" width="64" height="64"><p>Разработка и оптимизация модулей</p></article>
+          <article class="comp-card"><img src="img/competency-3.svg" alt="" width="64" height="64"><p>Интеграции с CRM и платёжными API</p></article>
+          <article class="comp-card"><img src="img/competency-4.svg" alt="" width="64" height="64"><p>Доработки интерфейса и логики</p></article>
+          <article class="comp-card"><img src="img/competency-5.svg" alt="" width="64" height="64"><p>Аудит и защита от уязвимостей</p></article>
+          <article class="comp-card"><img src="img/competency-6.svg" alt="" width="64" height="64"><p>Миграция и импорт данных</p></article>
+          <article class="comp-card"><img src="img/competency-7.svg" alt="" width="64" height="64"><p>Кэширование и ускорение отклика</p></article>
+          <article class="comp-card"><img src="img/competency-8.svg" alt="" width="64" height="64"><p>Технический SEO-аудит</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 class="section__title">Формат поддержки</h2>
+        <div class="support-grid">
+          <article class="support-card"><span class="support-card__num">01.</span><h3>Задачи по почте</h3><p>Привычный трекинг без лишней бюрократии.</p><img src="img/support1.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">02.</span><h3>Прозрачная отчётность</h3><p>История тикетов и списанных часов в одном месте.</p><img src="img/support2.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">03.</span><h3>Расширенное окно</h3><p>Реакция с раннего утра до позднего вечера.</p><img src="img/support3.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">04.</span><h3>Координатор проекта</h3><p>Единая точка входа по текущим задачам.</p><img src="img/support4.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">05.</span><h3>Гибкая оплата</h3><p>Безналичный расчёт по договору.</p><img src="img/support5.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">06.</span><h3>SLA и NDA</h3><p>Фиксированные сроки реакции и конфиденциальность.</p><img src="img/support6.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">07.</span><h3>Штатный состав</h3><p>Постоянная команда без случайных подрядчиков.</p><img src="img/support7.svg" alt="" width="64" height="64"></article>
+          <article class="support-card"><span class="support-card__num">08.</span><h3>Удобные каналы</h3><p>Почта, мессенджеры и созвоны по плану.</p><img src="img/support8.svg" alt="" width="64" height="64"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tariffs">
+      <div class="container">
+        <h2 class="section__title">Тарифы</h2>
+        <div class="tariffs">
+          <article class="tariff">
+            <h3>Стартовый</h3>
+            <ul>
+              <li>Базовые консультации и правки</li>
+              <li>Небольшие задачи по интерфейсу</li>
+              <li>Предоплата от 6 000 ₽/мес</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Связаться с нами</a>
+          </article>
+          <article class="tariff tariff--featured">
+            <h3>Бизнес</h3>
+            <ul>
+              <li>Приоритетный разбор задач</li>
+              <li>Регулярный аудит производительности</li>
+              <li>Предоплата от 30 000 ₽/мес</li>
+            </ul>
+            <a class="btn btn--primary" href="#contact">Связаться с нами</a>
+          </article>
+          <article class="tariff">
+            <h3>VIP</h3>
+            <ul>
+              <li>Максимально быстрый SLA</li>
+              <li>Выделенный контур тестирования</li>
+              <li>Индивидуальный договор</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Связаться с нами</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 class="section__title">Команда</h2>
+        <div class="team">
+          <article class="member"><div class="member__avatar">АС</div><h3>Алексей Соколов</h3><p>Руководитель веб-разработки</p></article>
+          <article class="member"><div class="member__avatar">ДВ</div><h3>Дмитрий Волков</h3><p>Инженер эксплуатации</p></article>
+          <article class="member"><div class="member__avatar">ЕМ</div><h3>Елена Морозова</h3><p>Менеджер сопровождения</p></article>
+          <article class="member"><div class="member__avatar">ИК</div><h3>Ирина Кузнецова</h3><p>Специалист по качеству</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="container">
+        <h2 class="section__title">Последние кейсы</h2>
+        <div class="cases">
+          <article class="case-card"><img src="img/cableman_ru.png" alt="Кейс 1"><h3>Кэширование и ускорение отклика</h3><p>Снизили время генерации страниц в разы.</p></article>
+          <article class="case-card"><img src="img/farbors_ru.jpg" alt="Кейс 2"><h3>Аналитика и воронка заявок</h3><p>Настроили события и отчёты по конверсии.</p></article>
+          <article class="case-card"><img src="img/lpcma_rus_v4.jpg" alt="Кейс 3"><h3>Обновление каталога и интеграций</h3><p>Автоматизировали синхронизацию остатков.</p></article>
+          <article class="case-card"><img src="img/nashagazeta_ch.png" alt="Кейс 4"><h3>Стабильность под пиковой нагрузкой</h3><p>Оптимизировали запросы и медиафайлы.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 class="section__title">Отзывы</h2>
+        <div class="review-box">
+          <p class="review-box__quote" id="reviewText">Команда оперативно разобралась с узкими местами и перевела обновления на предсказуемый график.</p>
+          <p class="review-box__author" id="reviewAuthor">Наталья С., руководитель проекта</p>
+          <div class="review-box__controls">
+            <button type="button" id="prevReview" aria-label="Предыдущий отзыв">&lt;</button>
+            <span id="reviewCounter">01 / 03</span>
+            <button type="button" id="nextReview" aria-label="Следующий отзыв">&gt;</button>
+          </div>
+        </div>
+
+        <div class="partners">
+          <img src="img/logo.png" alt="Партнёр 1">
+          <img src="img/logo_0.png" alt="Партнёр 2">
+          <img src="img/logo_2.png" alt="Партнёр 3">
+          <img src="img/logo-estee.png" alt="Партнёр 4">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title">FAQ</h2>
+        <div class="faq">
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Кто занимается поддержкой проекта?</button>
+            <div class="faq__a" hidden>Постоянные инженеры и менеджер, знакомые с архитектурой сайта.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Как оцениваются новые задачи?</button>
+            <div class="faq__a" hidden>После уточнения требований фиксируем оценку в часах до начала работ.</div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Что происходит с неиспользованными часами?</button>
+            <div class="faq__a" hidden>Условия переноса зависят от выбранного тарифа и договора.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div>
+        <h2>Оставить заявку</h2>
+        <p>Опишите задачу — ответим и предложим формат работы.</p>
+        <p class="footer__contacts">8 800 000-00-00<br>hello@example.local</p>
+      </div>
+
+      <form class="form" id="leadForm" novalidate>
+        <label class="sr-only" for="nameInput">Ваше имя</label>
+        <input id="nameInput" name="name" type="text" placeholder="Ваше имя" required>
+
+        <label class="sr-only" for="phoneInput">Телефон</label>
+        <input id="phoneInput" name="phone" type="tel" placeholder="Телефон" required>
+
+        <label class="sr-only" for="emailInput">E-mail</label>
+        <input id="emailInput" name="email" type="email" placeholder="E-mail" required>
+
+        <label class="sr-only" for="commentInput">Ваш комментарий</label>
+        <textarea id="commentInput" name="comment" rows="4" placeholder="Ваш комментарий"></textarea>
+
+        <label class="checkbox">
+          <input type="checkbox" id="consentInput" required>
+          <span>Согласен на обработку данных</span>
+        </label>
+
+        <button class="btn btn--primary" type="submit" id="submitBtn">Свяжитесь с нами</button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
