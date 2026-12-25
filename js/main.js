@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var FORM_ENDPOINT = "";
+  var FORM_ENDPOINT = "https://formcarry.com/s/xSUCIWiNMLK";
 
   var burgerBtn = document.getElementById("burgerBtn");
   var mobileMenu = document.getElementById("mobileMenu");
