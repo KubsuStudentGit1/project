@@ -137,5 +137,6 @@
         .finally(function () {
           submitBtn.disabled = false;
         });
+      });
   }
 }());
