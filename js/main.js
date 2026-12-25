@@ -112,22 +112,30 @@
 
       fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Accept": "application/json",
+          "Content-Type": "application/json"
+        },
         body: JSON.stringify({ name: name, phone: phone, email: email, comment: comment })
       })
         .then(function (response) {
-          if (!response.ok) {
-            throw new Error("Ошибка ответа сервера");
-          }
+          return response.json().then(function (data) {
+            if (!response.ok || (data && data.code && data.code !== 200)) {
+              throw new Error(data && data.message ? data.message : "Ошибка ответа сервера");
+            }
+            return data;
+          });
+        })
+        .then(function () {
           form.reset();
           formStatus.textContent = "Заявка отправлена.";
         })
-        .catch(function () {
+        .catch(function (err) {
+          console.error("Form error:", err);
           formStatus.textContent = "Не удалось отправить форму. Попробуйте ещё раз.";
         })
         .finally(function () {
           submitBtn.disabled = false;
         });
-    });
   }
 }());
