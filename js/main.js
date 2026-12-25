@@ -97,8 +97,26 @@
       var comment = document.getElementById("commentInput").value.trim();
       var consent = document.getElementById("consentInput").checked;
 
-      if (!name || !phone || !email || !consent) {
-        formStatus.textContent = "Заполните обязательные поля и подтвердите согласие.";
+      var digits = phone.replace(/\D/g, "");
+      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+
+      if (name.length < 2) {
+        formStatus.textContent = "Введите имя (не меньше 2 символов).";
+        return;
+      }
+
+      if (digits.length < 10 || digits.length > 15) {
+        formStatus.textContent = "Введите корректный номер телефона.";
+        return;
+      }
+
+      if (!emailOk) {
+        formStatus.textContent = "Введите корректный e-mail.";
+        return;
+      }
+
+      if (!consent) {
+        formStatus.textContent = "Подтвердите согласие на обработку данных.";
         return;
       }
 
